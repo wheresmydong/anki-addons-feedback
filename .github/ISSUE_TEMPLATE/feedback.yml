@@ -1,0 +1,22 @@
+name: Bug or idea
+description: Something doesn't work, or you'd like something added
+body:
+  - type: dropdown
+    id: addon
+    attributes:
+      label: Which add-on?
+      options: [Anki Atlas, Loadout, No Restart, Reread, Backdrop Video, Read Aloud, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, or what would you like?
+      description: For a bug, say what you did and what you saw. A screenshot helps. This page is public, so leave out anything private.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Anki version and computer
+      placeholder: Anki 26.11, Mac
