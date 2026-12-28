@@ -8,6 +8,7 @@ Found a bug, or have an idea? **[Tell me here](https://github.com/wheresmydong/a
 | [Loadout](https://ankiweb.net/shared/info/566866599) | The same add-ons and settings on every computer |
 | [Reread](https://ankiweb.net/shared/info/1145427724) | Review old cards, move only the ones you miss |
 | [No Restart](https://ankiweb.net/shared/info/1922712889) | Update add-ons while Anki stays open |
+| [Lock In](https://ankiweb.net/shared/info/1954783694) | Keep your Mac in Anki until your reviews are done (Mac) |
 | [Backdrop Video](https://ankiweb.net/shared/info/112379335) | A blurred video behind your cards |
 | [Read Aloud](https://ankiweb.net/shared/info/1227298382) | Highlight text and press V to hear it |
 
